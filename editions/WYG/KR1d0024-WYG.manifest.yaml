@@ -1,0 +1,118 @@
+canonical_identifier: bkk:krp/KR1d0024/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR1d0024/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 周禮疑義舉要
+  date: '2015-08-24 22:08:23.265242'
+  source:
+    repository: kanripo
+    path: KR1d0024
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR1d0024_000-WYG.yaml, hash: 'sha256:e42125b14a8bca1911b630c47c297587c4eb3ef8be9036e1091eba54983a95b0'}
+  - {seq: 1, filename: KR1d0024_001-WYG.yaml, hash: 'sha256:9b9ea8f343aee1ae46689b9bbb732d410c9edf41f040054f50908e9a8cfb6508'}
+  - {seq: 2, filename: KR1d0024_002-WYG.yaml, hash: 'sha256:596dba00873104a13d2b4602fa06835ccfebf7c41d3a7aec7b545e697ab6833e'}
+  - {seq: 3, filename: KR1d0024_003-WYG.yaml, hash: 'sha256:6527e08e2d8f6312b341e9adb8ac9136880a1ea4f54b1e82dd747740f85b7004'}
+  - {seq: 4, filename: KR1d0024_004-WYG.yaml, hash: 'sha256:5cf4d2c9c0c86814c4fbbe76704919f8b4c48d8154b129c010e062545f9c4ced'}
+  - {seq: 5, filename: KR1d0024_005-WYG.yaml, hash: 'sha256:da6b1f2746efa56113608b161c232b9e93814decd971f28d64a23c525ccca9cb'}
+  - {seq: 6, filename: KR1d0024_006-WYG.yaml, hash: 'sha256:7856b8ee58aa45695d263234315ac68a9ed99aaf8e8f6a66ccd8a6b263bb2ae3'}
+  - {seq: 7, filename: KR1d0024_007-WYG.yaml, hash: 'sha256:bfd9079b2a718304bcb0d8409e6b1a81170bb40e92961e074d2f36e74bd09c44'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR1d0024_000-WYG.markers.yaml, hash: 'sha256:6428bf871c3a855bbaa41a893aadaf3f695cf320fec8c87bec12ab263fde7d36'}
+  - {seq: 1, role: markers, filename: assets/KR1d0024_001-WYG.markers.yaml, hash: 'sha256:ca82dfdeac97c5792033ea097ef74b5e74022f4940394b934b17b1456a501173'}
+  - {seq: 2, role: markers, filename: assets/KR1d0024_002-WYG.markers.yaml, hash: 'sha256:f68e87c83f4a7d3494bf5b62ee462d8a5f858c037270dc515f0864ef10f1276f'}
+  - {seq: 3, role: markers, filename: assets/KR1d0024_003-WYG.markers.yaml, hash: 'sha256:b5b45053349758d972e5cdc8462ab9a22f2c2f07a345598ec304aa12a69092e3'}
+  - {seq: 4, role: markers, filename: assets/KR1d0024_004-WYG.markers.yaml, hash: 'sha256:76fbf2efc0f5cfdf162c0ddd6e36b0b225b462010abb4ce275623f0393b67212'}
+  - {seq: 5, role: markers, filename: assets/KR1d0024_005-WYG.markers.yaml, hash: 'sha256:400e4c074c53e3d7505e0806483ad18b4b3a2dace8d26e0f16055896831c706b'}
+  - {seq: 6, role: markers, filename: assets/KR1d0024_006-WYG.markers.yaml, hash: 'sha256:4e275027367469ddb49cae25aa16e93d6e9edb95ad108fd39e9c57e0a2bfda9f'}
+  - {seq: 7, role: markers, filename: assets/KR1d0024_007-WYG.markers.yaml, hash: 'sha256:300bec656087be9ed4225120189f7f2a75a5e25ea923b76aeecd7e07d5d7774c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR1d0024_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 990
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR1d0024_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 4029
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR1d0024_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 7120
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR1d0024_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 7068
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR1d0024_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 4646
+  label: juan 004
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR1d0024_WYG_005-1a
+    span:
+    - body
+    - 0
+    - 4886
+  label: juan 005
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR1d0024_WYG_006-1a
+    span:
+    - body
+    - 0
+    - 8285
+  label: juan 006
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR1d0024_WYG_007-1a
+    span:
+    - body
+    - 0
+    - 6107
+  label: juan 007
+  type: section
+  level: 1
+hash: sha256:af9cb31bf0987bf8acc79ca062912712bd419f1898653c3eebfae7d14ee22e05
